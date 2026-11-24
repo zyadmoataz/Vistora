@@ -7,7 +7,7 @@
 
 Headless e-commerce storefront built with **Next.js 14 (App Router)**, **Strict TypeScript**, **Wix Headless SDK (`@wix/stores`, `@wix/ecom`, `@wix/sdk`)**, **Zustand**, and **Tailwind CSS**.
 
-**Live Demo:** [https://vistora-sage.vercel.app](https://vistora-sage.vercel.app)
+**Live Demo:** [https://vistora-atelier.vercel.app/](https://vistora-atelier.vercel.app/)
 
 Designed around **SOLID / DRY** modularity, predictable state boundaries, client security controls, and fast Core Web Vitals. Every source module under `src/` adheres to single-responsibility separation (`<= 150` lines per file).
 
