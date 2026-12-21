@@ -9,6 +9,14 @@ Headless e-commerce storefront built with **Next.js 14 (App Router)**, **Strict 
 
 **Live Demo:** [https://vistora-atelier.vercel.app/](https://vistora-atelier.vercel.app/)
 
+### In 60 seconds
+
+- **What it is:** a fashion storefront where the catalogue, cart and checkout run on Wix Headless e-commerce APIs instead of a custom backend.
+- **Problem it solves:** a real store (products, variants, stock, member login, orders) without building order and payment infrastructure, with SEO and security handled in the app layer.
+- **Worth seeing:** `src/lib/sanitizeHtml.ts` and `next.config.mjs` (XSS allowlists, CSP and HSTS headers), `src/services/catalogService.ts` (TTL cache with timeout-guarded Wix queries and a local fallback), `src/hooks/useSessionSync.ts` (per-account cart and order isolation).
+- **Run it:** `npm install && npm run dev` on Node 20+, tests with `npm test`.
+- **Live:** https://vistora-atelier.vercel.app
+
 Designed around **SOLID / DRY** modularity, predictable state boundaries, client security controls, and fast Core Web Vitals. Every source module under `src/` adheres to single-responsibility separation (`<= 150` lines per file).
 
 ---
