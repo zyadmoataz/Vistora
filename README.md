@@ -17,7 +17,7 @@ Headless e-commerce storefront built with **Next.js 14 (App Router)**, **Strict 
 - **Run it:** `npm install && npm run dev` on Node 20+, tests with `npm test`.
 - **Live:** https://vistora-atelier.vercel.app
 
-Designed around **SOLID / DRY** modularity, predictable state boundaries, client security controls, and fast Core Web Vitals. Every source module under `src/` adheres to single-responsibility separation (`<= 150` lines per file).
+Designed around **SOLID / DRY** modularity, predictable state boundaries, client security controls, and fast Core Web Vitals.
 
 ---
 
