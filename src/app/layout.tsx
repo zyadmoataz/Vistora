@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   description:
     "Discover architectural silhouettes, Italian leather weekender bags, and precision timepieces built with Next.js 14, Wix Headless SDK, TypeScript, and Zustand.",
   keywords: ["Vistora Atelier", "luxury e-commerce", "Next.js 14", "TypeScript", "Wix Headless", "outerwear", "leather goods"],
-  authors: [{ name: "Zyaad Moataz" }],
+  authors: [{ name: "Zyad Moataz" }],
   icons: { icon: "/icon.svg", shortcut: "/favicon.ico", apple: "/icon.svg" },
   openGraph: {
     type: "website",
@@ -44,7 +44,7 @@ const ORG_SCHEMA = {
   "@type": "Organization",
   name: "Vistora Atelier",
   url: ENV.SITE_URL,
-  founder: "Zyaad Moataz",
+  founder: "Zyad Moataz",
   address: { "@type": "PostalAddress", addressLocality: "Cairo", addressCountry: "EG" },
 };
 

@@ -18,10 +18,9 @@ interface ReviewItem {
   verified: boolean;
 }
 
-const DEFAULT_REVIEWS: ReviewItem[] = [
-  { id: "r-1", author: "Karim El-Sayed", rating: 5, comment: "Exceptional drape and stitching. Fits true to size and arrives in protective garment packaging.", date: "Nov 2026", verified: true },
-  { id: "r-2", author: "Claire Laurent", rating: 5, comment: "Architectural silhouette without feeling rigid. Quickly became a staple piece in my wardrobe.", date: "Oct 2026", verified: true },
-];
+// Reviews start empty: anything shown here has to come from a real visitor of
+// this demo store, stored in their own browser.
+const DEFAULT_REVIEWS: ReviewItem[] = [];
 
 export default function ProductReviews({ productName, slug }: { productName: string; slug: string }) {
   const { user, isAuthenticated } = useAuthStore();
@@ -84,18 +83,26 @@ export default function ProductReviews({ productName, slug }: { productName: str
         <div>
           <span className="text-xs font-bold uppercase tracking-widest text-brand-700">Client Feedback</span>
           <h2 id="reviews-heading" className="text-2xl sm:text-3xl font-bold text-navy-950 mt-1">
-            Verified Reviews ({reviews.length})
+            Customer Reviews ({reviews.length})
           </h2>
         </div>
-        <div className="flex items-center gap-2 bg-slate-50 px-4 py-2 rounded-full border border-slate-200">
-          <StarIcon className="w-4 h-4 text-amber-500" />
-          <span className="text-sm font-bold text-navy-950">{avg} / 5.0</span>
-          <span className="text-xs text-slate-600">Average Rating</span>
-        </div>
+        {reviews.length > 0 && (
+          <div className="flex items-center gap-2 bg-slate-50 px-4 py-2 rounded-full border border-slate-200">
+            <StarIcon className="w-4 h-4 text-amber-500" />
+            <span className="text-sm font-bold text-navy-950">{avg} / 5.0</span>
+            <span className="text-xs text-slate-600">Average of {reviews.length} review{reviews.length === 1 ? "" : "s"}</span>
+          </div>
+        )}
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
         <div className="lg:col-span-7 flex flex-col gap-4">
+          {reviews.length === 0 && (
+            <p className="text-sm text-slate-600 p-5 rounded-3xl border border-dashed border-slate-300 bg-slate-50">
+              No reviews yet. This is a portfolio demo store, so reviews here come only from
+              visitors who write one in this browser.
+            </p>
+          )}
           {reviews.map((rev) => (
             <article key={rev.id} className="p-5 rounded-3xl border border-slate-200 bg-white shadow-soft flex flex-col gap-2.5">
               <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -124,7 +131,7 @@ export default function ProductReviews({ productName, slug }: { productName: str
               </button>
             ))}
           </div>
-          <Input id="review-author" label="Your Name" required value={author} onChange={(e) => setAuthor(e.target.value)} placeholder="e.g. Zyaad Moataz" />
+          <Input id="review-author" label="Your Name" required value={author} onChange={(e) => setAuthor(e.target.value)} placeholder="e.g. Zyad Moataz" />
           <div className="flex flex-col gap-1.5">
             <label htmlFor="review-comment" className="text-xs font-semibold text-slate-700">Review</label>
             <textarea id="review-comment" required rows={3} value={comment} onChange={(e) => setComment(e.target.value)} placeholder="Share fit, materials, and experience..." className="w-full ring-1 ring-slate-300 focus:ring-2 focus:ring-brand-600 rounded-xl px-4 py-3 text-sm text-navy-950 bg-white outline-none resize-none" />

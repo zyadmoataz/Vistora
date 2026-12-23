@@ -96,7 +96,7 @@ export default function LoginForm() {
 
       <form className="flex flex-col gap-4" onSubmit={handleSubmit}>
         {mode === AUTH_MODE.REGISTER && (
-          <Input id="username" label="Full Name" type="text" required autoComplete="name" value={username} placeholder="e.g. Zyaad Moataz" onChange={(e) => setUsername(e.target.value)} />
+          <Input id="username" label="Full Name" type="text" required autoComplete="name" value={username} placeholder="e.g. Zyad Moataz" onChange={(e) => setUsername(e.target.value)} />
         )}
         {mode !== AUTH_MODE.EMAIL_VERIFICATION ? (
           <Input id="email" label="Email Address" type="email" required autoComplete="email" value={email} placeholder="name@example.com" onChange={(e) => setEmail(e.target.value)} />

@@ -50,7 +50,7 @@ export default function ContactPage() {
 
           <div className="flex flex-col gap-4 p-6 rounded-3xl bg-slate-50 border border-slate-200/80 text-sm">
             <div><strong className="text-navy-950 block">Atelier Flagship</strong><span className="text-slate-600">Heliopolis (Misr El Gedida), Cairo, Egypt</span></div>
-            <div><strong className="text-navy-950 block">Direct Email</strong><a href="mailto:ziaadmoataz@gmail.com" className="text-brand-700 font-medium hover:underline">ziaadmoataz@gmail.com</a></div>
+            <div><strong className="text-navy-950 block">Direct Email</strong><a href="mailto:zyadmoaataz@gmail.com" className="text-brand-700 font-medium hover:underline">zyadmoaataz@gmail.com</a></div>
             <div><strong className="text-navy-950 block">Telephone & WhatsApp</strong><a href="tel:+201012766890" className="text-navy-900 font-medium hover:text-brand-600">+20 101 276 6890</a></div>
           </div>
         </div>
@@ -60,7 +60,7 @@ export default function ContactPage() {
             <h2 className="text-xl font-bold text-navy-950">Send a Direct Inquiry</h2>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <Input id="contact-name" label="Your Name" type="text" required autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} placeholder="Zyaad Moataz" />
+              <Input id="contact-name" label="Your Name" type="text" required autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} placeholder="Zyad Moataz" />
               <Input id="contact-email" label="Email Address" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" />
             </div>
 

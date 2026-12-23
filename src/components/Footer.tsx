@@ -66,7 +66,7 @@ export default function Footer() {
             </p>
             <div className="flex flex-col gap-1 text-slate-700">
               <span>Heliopolis (Misr El Gedida), Cairo, Egypt</span>
-              <a href="mailto:ziaadmoataz@gmail.com" className="font-semibold text-navy-950 hover:text-brand-600 transition-colors w-max">ziaadmoataz@gmail.com</a>
+              <a href="mailto:zyadmoaataz@gmail.com" className="font-semibold text-navy-950 hover:text-brand-600 transition-colors w-max">zyadmoaataz@gmail.com</a>
               <a href="tel:+201012766890" className="font-semibold text-navy-950 hover:text-brand-600 transition-colors w-max">+20 101 276 6890</a>
             </div>
             <SocialMediaLinks />
@@ -98,7 +98,7 @@ export default function Footer() {
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 text-xs text-slate-600">
-          <div>© {new Date().getFullYear()} Vistora Atelier. Engineered by <strong className="text-navy-950 font-semibold">Zyaad Moataz</strong>.</div>
+          <div>© {new Date().getFullYear()} Vistora Atelier. Engineered by <strong className="text-navy-950 font-semibold">Zyad Moataz</strong>.</div>
           <div className="flex items-center gap-6">
             <div><span className="text-slate-600 mr-2">Region:</span><span className="font-semibold text-navy-950">United States | English</span></div>
             <div><span className="text-slate-600 mr-2">Currency:</span><span className="font-semibold text-navy-950">$ USD</span></div>
